@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../../.."
+		},
+		{
+			"path": "../../../../Ciencia de datos/TPI/prediccion-ventas y clientes-data-science"
+		},
+		{
+			"path": "../../../../DesarrolloSoftPractica/VoteApp/vote-app-frontend"
+		},
+		{
+			"path": "../../../../../Soporte24/Producción/frro-python-2024-01/aa_TPI_Finanzas/finanzio"
+		}
+	],
+	"settings": {}
+}

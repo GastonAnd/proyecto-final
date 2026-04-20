@@ -1,0 +1,485 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout>
+	<style>
+		html {
+			scroll-behavior: smooth;
+		}
+		@keyframes fadeInUp {
+			from {
+				opacity: 0;
+				transform: translateY(20px);
+			}
+			to {
+				opacity: 1;
+				transform: translateY(0);
+			}
+		}
+		.animate-fade-in-up {
+			animation: fadeInUp 0.8s ease-out forwards;
+		}
+		.animate-delay-200 {
+			animation-delay: 0.2s;
+		}
+		.animate-delay-400 {
+			animation-delay: 0.4s;
+		}
+		.animate-delay-600 {
+			animation-delay: 0.6s;
+		}
+	</style>
+
+	<!-- Navbar -->
+	<nav
+		class="fixed top-4 left-1/2 transform -translate-x-1/2 z-50 bg-white/80 backdrop-blur-md border border-gray-200 rounded-full px-6 py-3 shadow-sm"
+	>
+		<div class="flex items-center gap-8">
+			<a
+				href="#experiencia"
+				class="text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors"
+				>Experiencia</a
+			>
+			<a
+				href="#skills"
+				class="text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors"
+				>Skills</a
+			>
+			<a
+				href="#proyectos"
+				class="text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors"
+				>Proyectos</a
+			>
+			<a
+				href="#sobre-mi"
+				class="text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors"
+				>Sobre mí</a
+			>
+			<a
+				href="#contacto"
+				class="text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors"
+				>Contacto</a
+			>
+		</div>
+	</nav>
+
+	<!-- Hero Section -->
+	<section
+		class="min-h-screen bg-gray-50 flex items-center justify-center px-6 pt-20"
+	>
+		<div class="max-w-4xl mx-auto text-center">
+			<h1
+				class="text-6xl md:text-7xl lg:text-8xl font-bold mb-6 animate-fade-in-up"
+			>
+				Hola! Soy <span
+					class="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-cyan-500"
+					>Gastón</span
+				>
+			</h1>
+			<p
+				class="text-xl text-gray-600 mb-12 max-w-2xl mx-auto animate-fade-in-up animate-delay-200"
+			>
+				Estudiante de Ingeniería en Sistemas, Desarrollador Full-Stack y Data
+				Scientist de Rosario, Argentina.
+			</p>
+			<div
+				class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up animate-delay-400"
+			>
+				<button
+					class="inline-flex items-center gap-2 border border-gray-300 rounded-full px-6 py-3 transition-all duration-300 hover:bg-gray-100 hover:shadow-md hover:-translate-y-0.5 active:translate-y-0"
+				>
+					<svg
+						class="w-4 h-4"
+						fill="none"
+						stroke="currentColor"
+						viewBox="0 0 24 24"
+					>
+						<path
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							stroke-width="2"
+							d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+						></path>
+					</svg>
+					Descargar CV
+				</button>
+				<button
+					class="inline-flex items-center gap-2 border border-gray-300 rounded-full px-6 py-3 transition-all duration-300 hover:bg-gray-100 hover:shadow-md hover:-translate-y-0.5 active:translate-y-0"
+				>
+					<svg
+						class="w-4 h-4"
+						fill="none"
+						stroke="currentColor"
+						viewBox="0 0 24 24"
+					>
+						<path
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							stroke-width="2"
+							d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+						></path>
+					</svg>
+					Contáctame
+				</button>
+				<button
+					class="inline-flex items-center gap-2 border border-gray-300 rounded-full px-6 py-3 transition-all duration-300 hover:bg-gray-100 hover:shadow-md hover:-translate-y-0.5 active:translate-y-0"
+				>
+					<svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+						<path
+							d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+						></path>
+					</svg>
+					LinkedIn
+				</button>
+			</div>
+		</div>
+	</section>
+
+	<!-- Experiencia / Educación -->
+	<section id="experiencia" class="py-20 bg-white">
+		<div class="max-w-4xl mx-auto px-6">
+			<h2 class="text-3xl font-bold text-gray-900 mb-12 text-center">
+				Experiencia & Educación
+			</h2>
+
+			<div class="relative">
+				<!-- Línea vertical -->
+				<div class="absolute left-4 top-0 bottom-0 w-0.5 bg-gray-300"></div>
+
+				<!-- Timeline items -->
+				<div class="relative pl-10">
+					<div class="mb-8">
+						<div
+							class="absolute left-2 w-4 h-4 bg-blue-500 rounded-full -translate-x-1/2 ring-4 ring-blue-100"
+						>
+						</div>
+						<div class="bg-white p-6 rounded-lg border border-gray-200">
+							<h3 class="text-xl font-semibold text-gray-900 mb-2">
+								Ingeniería en Sistemas
+							</h3>
+							<p class="text-gray-600 mb-1">
+								Universidad Tecnológica Nacional - UTN Rosario
+							</p>
+							<p class="text-sm text-gray-500">2020 - Presente</p>
+							<p class="text-gray-600 mt-2">
+								Estudiante avanzado enfocado en desarrollo de software y
+								ciencias de datos.
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Skills -->
+	<section id="skills" class="py-20 bg-gray-50">
+		<div class="max-w-6xl mx-auto px-6">
+			<h2 class="text-3xl font-bold text-gray-900 mb-12 text-center">Skills</h2>
+
+			<div class="grid md:grid-cols-3 gap-8">
+				<!-- Frontend -->
+				<div class="bg-white p-6 rounded-xl border border-gray-200">
+					<h3 class="text-lg font-semibold text-gray-900 mb-4">Frontend</h3>
+					<div class="flex flex-wrap gap-2">
+						<span
+							class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full hover:scale-110 transition-transform duration-200"
+							>Angular</span
+						>
+						<span
+							class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full hover:scale-110 transition-transform duration-200"
+							>React</span
+						>
+						<span
+							class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full hover:scale-110 transition-transform duration-200"
+							>TypeScript</span
+						>
+						<span
+							class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full hover:scale-110 transition-transform duration-200"
+							>HTML/CSS</span
+						>
+					</div>
+				</div>
+
+				<!-- Backend -->
+				<div class="bg-white p-6 rounded-xl border border-gray-200">
+					<h3 class="text-lg font-semibold text-gray-900 mb-4">Backend</h3>
+					<div class="flex flex-wrap gap-2">
+						<span
+							class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full hover:scale-110 transition-transform duration-200"
+							>Python</span
+						>
+						<span
+							class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full hover:scale-110 transition-transform duration-200"
+							>Node.js</span
+						>
+						<span
+							class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full hover:scale-110 transition-transform duration-200"
+							>MySQL</span
+						>
+						<span
+							class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full hover:scale-110 transition-transform duration-200"
+							>PostgreSQL</span
+						>
+					</div>
+				</div>
+
+				<!-- Data/Otros -->
+				<div class="bg-white p-6 rounded-xl border border-gray-200">
+					<h3 class="text-lg font-semibold text-gray-900 mb-4">Data/Otros</h3>
+					<div class="flex flex-wrap gap-2">
+						<span
+							class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full hover:scale-110 transition-transform duration-200"
+							>Scikit-Learn</span
+						>
+						<span
+							class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full hover:scale-110 transition-transform duration-200"
+							>Pandas</span
+						>
+						<span
+							class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full hover:scale-110 transition-transform duration-200"
+							>NumPy</span
+						>
+						<span
+							class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full hover:scale-110 transition-transform duration-200"
+							>LangChain</span
+						>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Proyectos -->
+	<section id="proyectos" class="py-20 bg-white">
+		<div class="max-w-6xl mx-auto px-6">
+			<h2 class="text-3xl font-bold text-gray-900 mb-12 text-center">
+				Proyectos
+			</h2>
+
+			<div class="grid md:grid-cols-2 gap-8">
+				<!-- Finanzio -->
+				<div
+					class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:border-blue-200"
+				>
+					<div class="h-48 bg-gray-200"></div>
+					<div class="p-6">
+						<h3 class="text-xl font-bold text-gray-900 mb-2">Finanzio</h3>
+						<div class="flex flex-wrap gap-2 mb-3">
+							<span
+								class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full"
+								>Python</span
+							>
+							<span
+								class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full"
+								>Flask</span
+							>
+							<span
+								class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full"
+								>MySQL</span
+							>
+						</div>
+						<p class="text-gray-600 mb-4">
+							Sistema integral de gestión financiera personal con arquitectura
+							MVC, autenticación JWT y manejo de sesiones seguro.
+						</p>
+						<div class="flex gap-3">
+							<button
+								class="px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-100 active:scale-95 transition-transform"
+								>Code</button
+							>
+							<button
+								class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-100 active:scale-95 transition-transform"
+								>Preview</button
+							>
+						</div>
+					</div>
+				</div>
+
+				<!-- VoteApp -->
+				<div
+					class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:border-blue-200"
+				>
+					<div class="h-48 bg-gray-200"></div>
+					<div class="p-6">
+						<h3 class="text-xl font-bold text-gray-900 mb-2">VoteApp</h3>
+						<div class="flex flex-wrap gap-2 mb-3">
+							<span
+								class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full"
+								>Angular</span
+							>
+							<span
+								class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full"
+								>TypeScript</span
+							>
+							<span
+								class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full"
+								>Chart.js</span
+							>
+						</div>
+						<p class="text-gray-600 mb-4">
+							Frontend dinámico para sistema de votación con visualización en
+							tiempo real y componentes reactivos.
+						</p>
+						<div class="flex gap-3">
+							<button
+								class="px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-100 active:scale-95 transition-transform"
+								>Code</button
+							>
+							<button
+								class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-100 active:scale-95 transition-transform"
+								>Preview</button
+							>
+						</div>
+					</div>
+				</div>
+
+				<!-- Predicción -->
+				<div
+					class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:border-blue-200"
+				>
+					<div class="h-48 bg-gray-200"></div>
+					<div class="p-6">
+						<h3 class="text-xl font-bold text-gray-900 mb-2">
+							Predicción de Ventas
+						</h3>
+						<div class="flex flex-wrap gap-2 mb-3">
+							<span
+								class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full"
+								>Scikit-Learn</span
+							>
+							<span
+								class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full"
+								>Pandas</span
+							>
+							<span
+								class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full"
+								>Python</span
+							>
+						</div>
+						<p class="text-gray-600 mb-4">
+							Análisis predictivo usando clustering y árboles de decisión para
+							segmentación de clientes con 94% de precisión.
+						</p>
+						<div class="flex gap-3">
+							<button
+								class="px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-100 active:scale-95 transition-transform"
+								>Code</button
+							>
+							<button
+								class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-100 active:scale-95 transition-transform"
+								>Preview</button
+							>
+						</div>
+					</div>
+				</div>
+
+				<!-- Agentes -->
+				<div
+					class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:border-blue-200"
+				>
+					<div class="h-48 bg-gray-200"></div>
+					<div class="p-6">
+						<h3 class="text-xl font-bold text-gray-900 mb-2">
+							Agentes Inteligentes
+						</h3>
+						<div class="flex flex-wrap gap-2 mb-3">
+							<span
+								class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full"
+								>LangChain</span
+							>
+							<span
+								class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full"
+								>OpenAI</span
+							>
+							<span
+								class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full"
+								>PostgreSQL</span
+							>
+						</div>
+						<p class="text-gray-600 mb-4">
+							Sistema de agentes inteligentes ReAct con herramientas
+							especializadas y generación de gráficos dinámicos.
+						</p>
+						<div class="flex gap-3">
+							<button
+								class="px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-100 active:scale-95 transition-transform"
+								>Code</button
+							>
+							<button
+								class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-100 active:scale-95 transition-transform"
+								>Preview</button
+							>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Sobre mí -->
+	<section id="sobre-mi" class="py-20 bg-gray-50">
+		<div class="max-w-6xl mx-auto px-6">
+			<h2 class="text-3xl font-bold text-gray-900 mb-12 text-center">
+				Sobre mí
+			</h2>
+
+			<div class="grid md:grid-cols-2 gap-12 items-center">
+				<div>
+					<p class="text-gray-600 mb-4">
+						Soy un apasionado desarrollador con experiencia en Full-Stack
+						Development y Data Science. Me especializo en crear soluciones
+						técnicas que combinan robustez backend con interfaces frontend
+						intuitivas.
+					</p>
+					<p class="text-gray-600 mb-4">
+						Fuera del código, soy baterista en la banda Hiperacústica, donde
+						encuentro el mismo equilibrio entre técnica y creatividad que aplico
+						en el desarrollo de software.
+					</p>
+					<p class="text-gray-600">
+						Creo firmemente que la mejor tecnología es aquella que resuelve
+						problemas reales de forma simple y elegante.
+					</p>
+				</div>
+				<div class="flex justify-center">
+					<div class="w-64 h-64 bg-gray-300 rounded-2xl rotate-3 shadow-lg">
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Contacto -->
+	<section id="contacto" class="py-20 bg-white">
+		<div class="max-w-4xl mx-auto px-6 text-center">
+			<h2 class="text-3xl font-bold text-gray-900 mb-12">Contacto</h2>
+			<p class="text-gray-600 mb-8">
+				¿Tienes un proyecto en mente? Me encantaría saber más sobre él y cómo
+				puedo ayudarte.
+			</p>
+			<div class="flex flex-col sm:flex-row gap-4 justify-center">
+				<a
+					href="mailto:gaston.andrada@example.com"
+					class="inline-flex items-center gap-2 px-6 py-3 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition-colors"
+				>
+					<svg
+						class="w-4 h-4"
+						fill="none"
+						stroke="currentColor"
+						viewBox="0 0 24 24"
+					>
+						<path
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							stroke-width="2"
+							d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+						></path>
+					</svg>
+					gaston.andrada@example.com
+				</a>
+			</div>
+		</div>
+	</section>
+</Layout>
